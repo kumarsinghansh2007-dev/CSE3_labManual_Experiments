@@ -5,25 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>experiment4</title>
 </head>
-<body>
-  <div style="width: 400px; margin: 20px auto; border-top: 3px solid black; border-left: 1px solid #ccc; border-right: 1px solid #ccc; border-bottom: 1px solid #ccc; padding: 10px;">
-        <center>
+<body><center>
+ <div style=border:2px ,solid,black; height:500px ;width:500px;>
+        
             <h1>Hotel Room Booking Form</h1>
 
-            <form action="#" method="post">
+           <fieldset> <form action="#" method="post">
                 <p>
                     <label for="fullname">Full Name:</label>
-                    <input type="text" id="fullname" name="fullname">
+                    <input type="text" id="fullname" name="fullname" required>
                 </p>
 
                 <p>
                     <label for="email">Email:</label>
-                    <input type="email" id="email" name="email">
+                    <input type="email" id="email" name="email" required>
                 </p>
 
                 <p>
                     <label for="phone">Phone:</label>
-                    <input type="tel" id="phone" name="phone">
+                    <input type="tel" id="phone" name="phone" maxlength="10">
                 </p>
 
                 <p>
@@ -59,7 +59,7 @@
                     <input type="submit" value="Book Now">
                     <input type="reset" value="Reset Form">
                 </p>
-            </form>
+            </form></fieldset>
         </center>
     </div>
     
