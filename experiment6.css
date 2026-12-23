@@ -24,7 +24,7 @@
 .box1{
     height:630px;
     width: 400px;
-     border: 0.8px solid black;
+     border: 2px solid black;
      box-shadow: inset;
      margin-top: 5px;
      display: inline-block;
